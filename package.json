@@ -32,6 +32,6 @@
 		"@mdn/browser-compat-data": "^8.0.0",
 		"editorconfig-checker": "^7.0.0",
 		"stylelint": "^18.0.0",
-		"stylelint-order": "^8.1.1"
+		"stylelint-order": "^9.0.0"
 	}
 }
