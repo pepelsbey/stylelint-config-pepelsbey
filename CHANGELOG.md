@@ -2,6 +2,29 @@
 
 All notable user-facing changes: added/removed properties, changed order.
 
+## [1.8.0](https://github.com/pepelsbey/stylelint-config-pepelsbey/compare/v1.7.0...v1.8.0) — November 30, 2026
+
+### Added properties
+
+- `corner`
+- `corner-block-end`
+- `corner-block-start`
+- `corner-bottom`
+- `corner-bottom-left`
+- `corner-bottom-right`
+- `corner-end-end`
+- `corner-end-start`
+- `corner-inline-end`
+- `corner-inline-start`
+- `corner-left`
+- `corner-right`
+- `corner-start-end`
+- `corner-start-start`
+- `corner-top`
+- `corner-top-left`
+- `corner-top-right`
+- `text-autospace-size`
+
 ## [1.7.0](https://github.com/pepelsbey/stylelint-config-pepelsbey/compare/v1.6.0...v1.7.0) — November 24, 2026
 
 ### Added properties

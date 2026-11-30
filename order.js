@@ -369,6 +369,28 @@ export const propertiesOrder = [
 
 	'border-shape',
 
+	'corner',
+
+	'corner-top',
+	'corner-right',
+	'corner-bottom',
+	'corner-left',
+
+	'corner-top-left',
+	'corner-top-right',
+	'corner-bottom-right',
+	'corner-bottom-left',
+
+	'corner-block-start',
+	'corner-block-end',
+	'corner-inline-start',
+	'corner-inline-end',
+
+	'corner-start-start',
+	'corner-start-end',
+	'corner-end-end',
+	'corner-end-start',
+
 	'corner-shape',
 	'corner-top-shape',
 	'corner-right-shape',
@@ -550,6 +572,7 @@ export const propertiesOrder = [
 	'text-size-adjust',
 	'text-fit',
 	'text-autospace',
+	'text-autospace-size',
 	'text-spacing-trim',
 
 	'ruby-align',
