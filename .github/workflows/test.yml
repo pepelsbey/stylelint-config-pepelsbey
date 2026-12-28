@@ -26,6 +26,9 @@ jobs:
 
       - name: Run tests
         run: npm test
+        env:
+          # editorconfig-checker downloads its binary through the GitHub API
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Check properties
         run: node update.js --check
